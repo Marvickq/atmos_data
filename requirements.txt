@@ -1,0 +1,5 @@
+pymc
+pytensor
+numpy
+xarray
+netCDF4
